@@ -29,7 +29,7 @@ to create a new line in current line and move the current line downwards - shift
 - create a new line in current line by pushing the existing line down : Ctrl + Shift + Enter
 - Insert line below: Ctrl + Enter
 --> create a new salesforce class -- Ctrl + Shift + P - type create new apex class 
---- vertical select- alt+shift
+--- vertical select- alt+shift -- this will work in all IDE like intellij, notepad ++, Vs code 
 
 This is the BEST way because: It creates proper metadata files, It stores file in correct location, It maintains Salesforce project structure 
 -- refactor --Renaming a class file - simple rename class name with  F2 shortcut- it will refactor all places like class name, file name, metadata file name
